@@ -2,7 +2,7 @@
 
 監控 ESG、資安、碳費、碳關稅、個資、食安等法規/揭露義務動態，用 Gemini 萃取「法規名稱／生效時間／適用對象」，作為「因法規要求而可能需要導入/升級 ERP、合規管理系統」的商機初篩訊號；並具備自動偵測機制，能發現清單以外沒預先想到的新興法規。
 
-🔗 **線上看板**：https://resatseng.github.io/google-trends-dashboard/regulation/
+🔗 **線上看板**：https://yujuigato.github.io/google-trends-dashboard/regulation/
 
 ---
 

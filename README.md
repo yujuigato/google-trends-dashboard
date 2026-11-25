@@ -2,7 +2,7 @@
 
 每週自動爬取 Google Trends 熱搜關鍵字，經過白名單過濾後，只保留與**總體商業環境**相關的詞彙，並以互動式儀表板呈現跨月趨勢與主題聚合分析。
 
-🔗 **線上儀表板**：https://resatseng.github.io/google-trends-dashboard/
+🔗 **線上儀表板**：https://yujuigato.github.io/google-trends-dashboard/
 
 ---
 
