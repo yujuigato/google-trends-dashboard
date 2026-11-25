@@ -2,7 +2,7 @@
 
 從 Google News 監控 ERP/CRM/企業管理軟體競爭對手的相關新聞，經 Gemini 逐則判斷「是否真的與該公司相關」與「是否為負面事件」，依競爭者分區呈現，作為業務負面情報的初篩訊號；同時監控本公司（鼎新數智）自身新聞的正負面動態。
 
-🔗 **線上看板**：https://resatseng.github.io/google-trends-dashboard/competitor/
+🔗 **線上看板**：https://yujuigato.github.io/google-trends-dashboard/competitor/
 
 ---
 
